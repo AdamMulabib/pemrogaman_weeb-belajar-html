@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fisika Keren</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap" rel="stylesheet">
+<style>
+    /* ===== Gaya Umum ===== */
+    body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #fff;
+    }
+
+    a { color: #ff6f61; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ===== Header ===== */
+    header {
+        background: linear-gradient(90deg, #ff416c, #ff4b2b);
+        padding: 50px 20px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+        font-family: 'Orbitron', sans-serif;
+        font-size: 3rem;
+        margin: 0;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        0% { text-shadow: 0 0 10px #ff6f61, 0 0 20px #ff6f61; }
+        100% { text-shadow: 0 0 20px #ff4b2b, 0 0 40px #ff4b2b; }
+    }
+
+    /* ===== Main & Artikel ===== */
+    main {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    article {
+        background: rgba(255,255,255,0.05);
+        border-radius: 15px;
+        margin-bottom: 30px;
+        padding: 25px;
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    article:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    article h2 {
+        font-family: 'Orbitron', sans-serif;
+        color: #ff6f61;
+        margin-top: 0;
+    }
+
+    article p {
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    article img {
+        max-width: 100%;
+        border-radius: 10px;
+        margin: 15px 0;
+        transition: transform 0.3s;
+    }
+
+    article img:hover {
+        transform: scale(1.05);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #111;
+        margin-top: 50px;
+    }
+
+    /* ===== Animasi Artikel ===== */
+    article {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeInUp 1s forwards;
+    }
+
+    article:nth-child(1) { animation-delay: 0.2s; }
+    article:nth-child(2) { animation-delay: 0.4s; }
+    article:nth-child(3) { animation-delay: 0.6s; }
+    article:nth-child(4) { animation-delay: 0.8s; }
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Fisika Keren & Futuristik</h1>
+</header>
+
+<main>
+
+<article>
+    <h2>Neutron Star: Padatnya Tak Terkira</h2>
+    <img src="gambar/neutron.webp" alt="Neutron Star">
+    <p>Bintang neutron adalah inti bintang yang telah runtuh dari sebuah bintang super raksasa masif, yang memiliki massa total antara 10 hingga 25 massa Matahari. Setelah mengalami ledakan supernova, inti bintang ini mengalami keruntuhan gravitasi yang sangat kuat, memampatkan materi hingga mencapai kerapatan yang luar biasa tinggi. Akibatnya, bintang neutron menjadi objek terkecil dan terpadat di alam semesta, dengan radius sekitar 10 kilometer dan massa sekitar 1,4 kali massa Matahari. Meskipun ukurannya sangat kecil, bintang neutron memiliki massa yang sangat besar, sehingga kerapatannya sangat tinggi.
+
+Materi di dalam bintang neutron sebagian besar terdiri dari neutron, yang terbentuk ketika tekanan dan suhu yang ekstrem menyebabkan elektron dan proton bergabung. Proses ini menghasilkan tekanan degenerasi neutron yang menahan bintang agar tidak runtuh lebih lanjut. Namun, jika massa bintang neutron melebihi batas tertentu, tekanan ini tidak cukup untuk menahan keruntuhan, dan bintang akan berubah menjadi lubang hitam.
+
+Bintang neutron juga dikenal karena rotasinya yang sangat cepat, bahkan ada yang berputar hingga 716 kali per detik. Beberapa bintang neutron memancarkan sinar elektromagnetik dalam bentuk pulsa yang teratur, yang dikenal sebagai pulsar. Fenomena ini pertama kali diamati pada tahun 1967 oleh Jocelyn Bell Burnell dan Antony Hewish.
+
+Selain itu, bintang neutron juga menjadi objek penelitian penting dalam fisika nuklir dan relativitas umum, karena kondisi ekstrem di dalamnya memungkinkan ilmuwan untuk mempelajari perilaku materi dan gaya fundamental alam semesta.</p>
+    <p><a href="https://id.wikipedia.org/wiki/Bintang_neutron" target="_blank">Pelajari lebih lanjut</a></p>
+</article>
+
+<article>
+    <h2>Lubang Hitam: Misteri Gelap Alam Semesta</h2>
+    <img src="gambar/cK9mPpNsGv5yAmD7LrbUMQ-970-80.jpg.webp" alt="Lubang Hitam">
+    <p>Black hole adalah objek astronomi dengan gravitasi yang sangat kuat sehingga tidak ada yang bisa lolos, bahkan cahaya sekalipun. Hal ini terjadi karena materi yang sangat banyak terkumpul dalam ruang yang sangat kecil. Batas di sekitar black hole disebut horizon peristiwa (event horizon), yang menandai titik di mana kecepatan pelarian melebihi kecepatan cahaya. Di dalam horizon peristiwa, tidak ada informasi yang bisa keluar, membuatnya menjadi misteri besar dalam fisika.
+
+Proses pembentukan black hole dimulai ketika bintang masif kehabisan bahan bakar nuklirnya dan tidak lagi dapat menahan tekanan gravitasi. Akibatnya, inti bintang runtuh dan membentuk singularitas, titik dengan kerapatan tak terhingga di pusat black hole. Singularitas ini dikelilingi oleh event horizon, yang merupakan batas di mana kecepatan pelarian mencapai kecepatan cahaya.
+
+Meskipun tidak dapat diamati secara langsung, keberadaan black hole dapat dideteksi melalui pengaruh gravitasi terhadap objek di sekitarnya dan melalui emisi sinar-X dari materi yang jatuh ke dalamnya. Contohnya, Sagittarius A* adalah black hole supermasif yang terletak di pusat galaksi Bima Sakti dan memiliki massa sekitar 4 juta kali massa Matahari.</p>
+    <p><a href="https://id.wikipedia.org/wiki/Lubang_hitam" target="_blank">Pelajari lebih lanjut</a></p>
+</article>
+
+<article>
+    <h2>Gelombang Gravitasi: Riak Ruang Waktu</h2>
+    <img src="gambar/Gravity_Waves_StillImage.jpg" alt="Gelombang Gravitasi">
+    <p>Gelombang gravitasi adalah riak di ruang-waktu yang dihasilkan oleh pergerakan benda sangat masif, seperti tabrakan black hole atau bintang neutron. Gelombang ini membawa informasi tentang peristiwa kosmik ekstrem yang tidak bisa diamati melalui cahaya atau partikel biasa. Gelombang gravitasi pertama kali diprediksi oleh Albert Einstein pada tahun 1916 dalam teori relativitas umum. Baru pada tahun 2015, detektor LIGO (Laser Interferometer Gravitational-Wave Observatory) berhasil mendeteksi gelombang gravitasi secara langsung.
+
+Deteksi gelombang gravitasi membuka era baru astronomi, memungkinkan ilmuwan mempelajari peristiwa kosmik dari perspektif gravitasi. Gelombang ini juga memungkinkan astronom mempelajari tabrakan black hole, bintang neutron, dan kondisi ekstrem materi di alam semesta. Detektor seperti LIGO dan Virgo sangat sensitif, mampu mengukur perubahan panjang yang jauh lebih kecil dibanding diameter proton. Penemuan ini membuktikan teori Einstein sekaligus membuka jendela baru untuk astronomi multi-messenger, di mana data dari gelombang gravitasi digabung dengan cahaya dan partikel untuk memahami alam semesta secara lebih lengkap.</p>
+    <p><a href="https://id.wikipedia.org/wiki/Gelombang_gravitasi" target="_blank">Pelajari lebih lanjut</a></p>
+</article>
+
+<article>
+    <h2>Tips Belajar Fisika Ala Niel</h2>
+    <p>1. Pahami konsep sebelum hafal rumus.</p>
+    <p>2. Gunakan visualisasi seperti grafik dan animasi.</p>
+    <p>3. Latihan soal rutin agar terbiasa dengan pola soal.</p>
+    <p>4. Diskusi dengan teman atau guru untuk perspektif baru.</p>
+</article>
+
+</main>
+
+<footer>
+    &copy; 2025 Niel Mulabib | Fisika Super Keren
+</footer>
+
+</body>
+</html>
